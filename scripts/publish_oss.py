@@ -51,7 +51,7 @@ def main(bucket_name: str, folder: Path, *args):
             continue
         print(f">>> Uploading {key} ...")
         if key.endswith(".json"):
-            meta = ["--meta", "Content-Type:application/json;charset=utf-8"]
+            meta = ["--content-type", "application/json;charset=utf-8"]
         else:
             meta = []
         _call_oss(
