@@ -124220,4 +124220,360 @@
     "mapId": 8413,
     "name": ""
   }]
+}, {
+  "id": 8414,
+  "coordinates": [
+    [],
+    []
+  ],
+  "age": "-",
+  "name": "清麗の夜は仄かな淡雪のようで",
+  "longName": "清麗の夜は仄かな淡雪のようで",
+  "flags": ["isEvent", "noClearMarkWithComplete", "changeDispClosedMessage"],
+  "banner": "https://static.atlasacademy.io/JP/Banner/event_war_80625.png",
+  "priority": 10190,
+  "bgm": {
+    "id": 0
+  },
+  "script": "https://static.atlasacademy.io/JP/Script/Common/NONE.txt",
+  "eventId": 80646,
+  "eventName": "清麗の夜は仄かな淡雪のようで",
+  "warAdds": [{
+    "warId": 8414,
+    "type": "bgImage",
+    "priority": 1,
+    "overwriteId": 303200,
+    "condType": "questClear",
+    "targetId": 94165401,
+    "startedAt": 1797498000,
+    "endedAt": 1798689599
+  }],
+  "maps": [{
+    "id": 8414,
+    "mapImage": "https://static.atlasacademy.io/JP/Terminal/MapImgs/img_questmap_008414/img_questmap_008414.png",
+    "bgm": {
+      "id": 1112
+    }
+  }],
+  "spots": [{
+    "id": 841401,
+    "mapId": 8414,
+    "name": "カルデアゲート",
+    "quests": [{
+      "id": 94165400,
+      "name": "プロローグ",
+      "type": "main",
+      "flags": ["noBattle"],
+      "consume": 0,
+      "afterClear": "close",
+      "recommendLv": "1",
+      "spotId": 841401,
+      "warId": 8414,
+      "giftIcon": "https://static.atlasacademy.io/JP/Items/3.png",
+      "gifts": [{
+        "id": 94165420,
+        "type": "servant",
+        "objectId": 9770500,
+        "num": 10
+      }, {
+        "id": 94165420,
+        "type": "eventSvtJoin",
+        "objectId": 506100,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "questClear",
+        "targetId": 5000000,
+        "closedMessage": "『アフタータイムのはじまり』クリアで開放"
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "phasesNoBattle": [1],
+      "phaseScripts": [{
+        "phase": 1,
+        "scripts": [{
+          "scriptId": "9416540010",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540010.txt"
+        }]
+      }],
+      "priority": 94165599,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165401,
+      "name": "第一節『アンチクリスマス過激派』",
+      "type": "main",
+      "consume": 5,
+      "afterClear": "close",
+      "recommendLv": "70",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 42975,
+        "type": "servant",
+        "objectId": 9409820,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 94165400
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "phaseScripts": [{
+        "phase": 1,
+        "scripts": [{
+          "scriptId": "9416540110",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540110.txt"
+        }, {
+          "scriptId": "9416540111",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540111.txt"
+        }]
+      }],
+      "priority": 94165598,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165402,
+      "name": "",
+      "type": "main",
+      "consume": 5,
+      "afterClear": "close",
+      "recommendLv": "80",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 200,
+        "objectId": 2,
+        "num": 1
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 94165401
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }, {
+        "type": "forceFalse",
+        "targetId": 0,
+        "closedMessage": "データ更新後に開放"
+      }],
+      "phases": [1, 2],
+      "priority": 94165597,
+      "noticeAt": 1797498000,
+      "openedAt": 1797584400,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165501,
+      "name": "黒くつした集め 雪道の緊急往診",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 30,
+      "afterClear": "repeatLast",
+      "recommendLv": "20",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 14000,
+        "objectId": 102,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "priority": 94165499,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165502,
+      "name": "黒くつした集め 輝きすぎるイルミネーション",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 35,
+      "afterClear": "repeatLast",
+      "recommendLv": "40",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 14000,
+        "objectId": 102,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "priority": 94165498,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165503,
+      "name": "黒くつした集め 奇跡宿りし雪景色の彫刻展",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 40,
+      "afterClear": "repeatLast",
+      "recommendLv": "60",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 13000,
+        "objectId": 101,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "priority": 94165497,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165504,
+      "name": "黒くつした集め 愛のランドマークツリー",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 40,
+      "afterClear": "repeatLast",
+      "recommendLv": "70",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 13000,
+        "objectId": 101,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "priority": 94165496,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165505,
+      "name": "",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 40,
+      "afterClear": "repeatLast",
+      "recommendLv": "75",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 12000,
+        "objectId": 100,
+        "num": 1
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }, {
+        "type": "forceFalse",
+        "targetId": 0,
+        "closedMessage": "データ更新後に開放"
+      }],
+      "phases": [1],
+      "priority": 94165495,
+      "noticeAt": 1797498000,
+      "openedAt": 1797584400,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165600,
+      "name": "アンチクリスマスにも祝福を",
+      "type": "event",
+      "flags": ["actConsumeBattleWin", "displayLoopmark"],
+      "consumeType": "item",
+      "consume": 5,
+      "consumeItem": [{
+        "itemId": 94165404,
+        "amount": 5
+      }],
+      "afterClear": "repeatLast",
+      "recommendLv": "60",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 15000,
+        "objectId": 4001,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }],
+      "phases": [1],
+      "priority": 94165399,
+      "noticeAt": 1797498000,
+      "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }]
+  }]
 }]

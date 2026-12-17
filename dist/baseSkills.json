@@ -96193,6 +96193,78 @@
     }]
   }]
 }, {
+  "id": 940480,
+  "name": "モノホワイト・クリスマス EX",
+  "unmodifiedDetail": "自身の『清麗の夜は仄かな淡雪のようで』における攻撃の威力を100%アップ＆クエストクリア時に得られる絆を50%増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00301.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23645,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 1000
+    }]
+  }, {
+    "funcId": 23646,
+    "svals": [{
+      "Target": 1,
+      "Individuality": 0,
+      "EventId": 80646,
+      "RateCount": 500
+    }]
+  }]
+}, {
+  "id": 940481,
+  "name": "モノホワイト・クリスマス A",
+  "unmodifiedDetail": "自身の『清麗の夜は仄かな淡雪のようで』における攻撃の威力を50%アップ＆クエストクリア時に得られる絆を20%増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00301.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23645,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 500
+    }]
+  }, {
+    "funcId": 23646,
+    "svals": [{
+      "Target": 1,
+      "Individuality": 0,
+      "EventId": 80646,
+      "RateCount": 200
+    }]
+  }]
+}, {
+  "id": 940482,
+  "name": "モノホワイト・クリスマス B",
+  "unmodifiedDetail": "自身の『清麗の夜は仄かな淡雪のようで』における攻撃の威力を30%アップ＆クエストクリア時に得られる絆を20%増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00301.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23644,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 300
+    }]
+  }, {
+    "funcId": 23646,
+    "svals": [{
+      "Target": 1,
+      "Individuality": 0,
+      "EventId": 80646,
+      "RateCount": 200
+    }]
+  }]
+}, {
   "id": 941650,
   "name": "黄昏に輝く EX",
   "ruby": "たそがれにかがやく",
@@ -113424,6 +113496,42 @@
       "Turn": 3,
       "Count": -1,
       "Value": 500
+    }]
+  }]
+}, {
+  "id": 970986,
+  "name": "",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [1],
+  "functions": [{
+    "funcId": 753,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": 1,
+      "Value": 1,
+      "ExtendBuffHalfTurnInOpponentTurn": 1
+    }]
+  }]
+}, {
+  "id": 970987,
+  "name": "",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [1],
+  "functions": [{
+    "funcId": 465,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1000
+    }]
+  }, {
+    "funcId": 4895,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 0,
+      "Value2": 1
     }]
   }]
 }, {
@@ -258030,6 +258138,550 @@
     }]
   }]
 }, {
+  "id": 995505,
+  "name": "アーチ・スマイリング",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に無敵状態(2回)を付与＆〔混沌〕特攻状態を25%付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00403.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409800,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 289,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 2
+    }]
+  }, {
+    "funcId": 3240,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 250
+    }]
+  }]
+}, {
+  "id": 995506,
+  "name": "アーチ・スマイリング",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に無敵状態(2回)を付与＆〔混沌〕特攻状態を30%付与[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00403.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409800,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 289,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 2
+    }]
+  }, {
+    "funcId": 3240,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 300
+    }]
+  }]
+}, {
+  "id": 995507,
+  "name": "ゴシックベルのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "ゴシックベルのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409800,
+    "num": 2,
+    "priority": 1,
+    "strengthStatus": 1,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23647,
+    "svals": [{
+      "Individuality": 11024,
+      "EventId": 80646,
+      "AddCount": 1
+    }]
+  }]
+}, {
+  "id": 995508,
+  "name": "ゴシックベルのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "ゴシックベルのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409800,
+    "num": 2,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23647,
+    "svals": [{
+      "Individuality": 11024,
+      "EventId": 80646,
+      "AddCount": 2
+    }]
+  }]
+}, {
+  "id": 995509,
+  "name": "聖夜の一頁",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に毎ターンNP4%獲得状態を付与＆Quickカード性能を3%アップ＆Artsカード性能を3%アップ＆宝具威力を3%アップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00607.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409810,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 324,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 400
+    }]
+  }, {
+    "funcId": 100,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 30
+    }]
+  }, {
+    "funcId": 109,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 30
+    }]
+  }, {
+    "funcId": 247,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 30
+    }]
+  }]
+}, {
+  "id": 995510,
+  "name": "聖夜の一頁",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に毎ターンNP5%獲得状態を付与＆Quickカード性能を5%アップ＆Artsカード性能を5%アップ＆宝具威力を5%アップ[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00607.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409810,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 324,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 500
+    }]
+  }, {
+    "funcId": 100,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 50
+    }]
+  }, {
+    "funcId": 109,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 50
+    }]
+  }, {
+    "funcId": 247,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 50
+    }]
+  }]
+}, {
+  "id": 995511,
+  "name": "シェイドクッキーのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "シェイドクッキーのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409810,
+    "num": 2,
+    "priority": 1,
+    "strengthStatus": 1,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23648,
+    "svals": [{
+      "Individuality": 11023,
+      "EventId": 80646,
+      "AddCount": 1
+    }]
+  }]
+}, {
+  "id": 995512,
+  "name": "シェイドクッキーのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "シェイドクッキーのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409810,
+    "num": 2,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23648,
+    "svals": [{
+      "Individuality": 11023,
+      "EventId": 80646,
+      "AddCount": 2
+    }]
+  }]
+}, {
+  "id": 995513,
+  "name": "嗤う傍聴者",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に〔秩序〕特攻状態を15%付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00301.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409820,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 3504,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 150
+    }]
+  }]
+}, {
+  "id": 995514,
+  "name": "嗤う傍聴者",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に〔秩序〕特攻状態を20%付与[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00301.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409820,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 3504,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 200
+    }]
+  }]
+}, {
+  "id": 995515,
+  "name": "ノワールキャンドルのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "ノワールキャンドルのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409820,
+    "num": 2,
+    "priority": 1,
+    "strengthStatus": 1,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23649,
+    "svals": [{
+      "Individuality": 11022,
+      "EventId": 80646,
+      "AddCount": 1
+    }]
+  }]
+}, {
+  "id": 995516,
+  "name": "ノワールキャンドルのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "ノワールキャンドルのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409820,
+    "num": 2,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23649,
+    "svals": [{
+      "Individuality": 11022,
+      "EventId": 80646,
+      "AddCount": 2
+    }]
+  }]
+}, {
+  "id": 995517,
+  "name": "白雪と共に",
+  "ruby": "-",
+  "unmodifiedDetail": "自身のBusterカード性能を8%アップ＆〔毒〕特攻状態を15%付与＆NPを30%チャージした状態でバトルを開始する",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00306.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409830,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 118,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 80
+    }]
+  }, {
+    "funcId": 23675,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 150
+    }]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }]
+  }]
+}, {
+  "id": 995518,
+  "name": "白雪と共に",
+  "ruby": "-",
+  "unmodifiedDetail": "自身のBusterカード性能を10%アップ＆〔毒〕特攻状態を20%付与＆NPを50%チャージした状態でバトルを開始する[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00306.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409830,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 118,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100
+    }]
+  }, {
+    "funcId": 23675,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 200
+    }]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 5000
+    }]
+  }]
+}, {
+  "id": 995519,
+  "name": "わるい子くつしたのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "わるい子くつしたのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409830,
+    "num": 2,
+    "priority": 1,
+    "strengthStatus": 1,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23650,
+    "svals": [{
+      "Individuality": 11026,
+      "EventId": 80646,
+      "AddCount": 1
+    }]
+  }]
+}, {
+  "id": 995520,
+  "name": "わるい子くつしたのドロップ獲得数アップ",
+  "ruby": "-",
+  "unmodifiedDetail": "わるい子くつしたのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00200.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409830,
+    "num": 2,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4,
+    "eventId": 80646
+  }],
+  "functions": [{
+    "funcId": 23650,
+    "svals": [{
+      "Individuality": 11026,
+      "EventId": 80646,
+      "AddCount": 2
+    }]
+  }]
+}, {
+  "id": 995521,
+  "name": "背を押してくれたもの",
+  "ruby": "-",
+  "unmodifiedDetail": "[servantName 306500](ランサー)装備時のみ、自身がフィールドにいる間、味方全体の宝具威力を10%アップ＆〔混沌〕特攻状態を15%付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00302.png",
+  "coolDown": [0],
+  "actIndividuality": [{
+    "id": 306500
+  }],
+  "skillSvts": [{
+    "svtId": 9312720,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 872,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100,
+      "OnField": 1
+    }]
+  }, {
+    "funcId": 3243,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 150,
+      "OnField": 1
+    }]
+  }]
+}, {
+  "id": 995522,
+  "name": "悪い子用プレゼント袋",
+  "ruby": "-",
+  "unmodifiedDetail": "[servantName 506100](キャスター)装備時のみ、自身に毎ターンスター8個獲得状態を付与 ＋ 自身がフィールドにいる間、味方全体に〔秩序〕特攻状態を8%付与＆〔善〕特攻状態を8%付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00605.png",
+  "coolDown": [0],
+  "actIndividuality": [{
+    "id": 506100
+  }],
+  "skillSvts": [{
+    "svtId": 9312730,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 334,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 8
+    }]
+  }, {
+    "funcId": 7497,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 80,
+      "OnField": 1
+    }]
+  }, {
+    "funcId": 8738,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 80,
+      "OnField": 1
+    }]
+  }]
+}, {
   "id": 995523,
   "name": "",
   "type": "passive",
@@ -258106,6 +258758,79 @@
     }]
   }]
 }, {
+  "id": 995528,
+  "name": "救済の令印",
+  "ruby": "きゅうさいのれいいん",
+  "unmodifiedDetail": "刻印されたカードの〔死霊と悪魔〕に対するクリティカル威力を20%アップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00303.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23672,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 200,
+      "ShowState": 1
+    }]
+  }]
+}, {
+  "id": 995529,
+  "name": "聖夜のカトラリー",
+  "ruby": "せいやのかとらりー",
+  "unmodifiedDetail": "刻印されたカードによる攻撃時に、自身の毒・呪い・やけど状態を1つ解除 ＋ 刻印されたカードのNP獲得量を5%アップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00608.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 21636,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 995549,
+      "Value2": 1,
+      "ShowState": -1
+    }]
+  }, {
+    "funcId": 5623,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 50
+    }]
+  }]
+}, {
+  "id": 995530,
+  "name": "竜の魔女",
+  "ruby": "りゅうのまじょ",
+  "unmodifiedDetail": "Busterカードに刻印時のみ、刻印されたカードのクリティカル威力を20%アップ ＋ 刻印されたカードによる攻撃時にスターを2個獲得",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00303.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 3627,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 200,
+      "ShowState": 1
+    }]
+  }, {
+    "funcId": 21636,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 995550,
+      "Value2": 1,
+      "ShowState": -1
+    }]
+  }]
+}, {
   "id": 995531,
   "name": "カルデア学園ウィンターキャンプ",
   "ruby": "-",
@@ -258122,6 +258847,34 @@
     "funcId": 96,
     "svals": [{
       "AddCount": 50
+    }]
+  }]
+}, {
+  "id": 995549,
+  "name": "",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 2451,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 0,
+      "Value2": 1,
+      "DisplayNoEffectCauses": "Avoided"
+    }]
+  }]
+}, {
+  "id": 995550,
+  "name": "",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 475,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 2
     }]
   }]
 }, {
@@ -288963,7 +289716,7 @@
     "strengthStatus": 99,
     "condQuestId": 94165301,
     "condQuestPhase": 3,
-    "flag": 16
+    "flag": 128
   }],
   "functions": [{
     "funcId": 21660,
@@ -322030,9 +322783,10 @@
     "svtId": 600710,
     "num": 1,
     "priority": 2,
+    "strengthStatus": 99,
     "condQuestId": 94158906,
     "condQuestPhase": 3,
-    "flag": 16
+    "flag": 128
   }, {
     "svtId": 9948190,
     "num": 1,
@@ -325539,6 +326293,736 @@
       "Value": 2800
     }, {
       "Value": 3000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2735650,
+  "name": "単独行動（サンタ） EX",
+  "ruby": "たんどくこうどう（さんた）",
+  "unmodifiedDetail": "自身のクリティカル威力をアップ＆毎ターンスター3個獲得状態を付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00101.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 199,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100
+    }]
+  }, {
+    "funcId": 333,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 3
+    }]
+  }]
+}, {
+  "id": 2736650,
+  "name": "うたかたの夢を抱いて EX",
+  "ruby": "うたかたのゆめをだいて",
+  "unmodifiedDetail": "味方全体のQuickカード性能をアップ[{0}](3ターン)＆Artsカード性能をアップ[{0}](3ターン)＆無敵状態を付与(1回・3ターン)＆NPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00314.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "skillSvts": [{
+    "svtId": 306500,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 107,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100
+    }, {
+      "Value": 110
+    }, {
+      "Value": 120
+    }, {
+      "Value": 130
+    }, {
+      "Value": 140
+    }, {
+      "Value": 150
+    }, {
+      "Value": 160
+    }, {
+      "Value": 170
+    }, {
+      "Value": 180
+    }, {
+      "Value": 200
+    }]
+  }, {
+    "funcId": 116,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100
+    }, {
+      "Value": 110
+    }, {
+      "Value": 120
+    }, {
+      "Value": 130
+    }, {
+      "Value": 140
+    }, {
+      "Value": 150
+    }, {
+      "Value": 160
+    }, {
+      "Value": 170
+    }, {
+      "Value": 180
+    }, {
+      "Value": 200
+    }]
+  }, {
+    "funcId": 291,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 466,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1000
+    }, {
+      "Value": 1100
+    }, {
+      "Value": 1200
+    }, {
+      "Value": 1300
+    }, {
+      "Value": 1400
+    }, {
+      "Value": 1500
+    }, {
+      "Value": 1600
+    }, {
+      "Value": 1700
+    }, {
+      "Value": 1800
+    }, {
+      "Value": 2000
+    }]
+  }, {
+    "funcId": 472,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2737550,
+  "name": "清厳にしてあたたかな夜 A",
+  "ruby": "せいげんにしてあたたかなよる",
+  "unmodifiedDetail": "スターを大量獲得[{0}] ＋ 味方全体のクリティカル威力をアップ[{0}](3ターン)＆宝具威力をアップ[{0}](3ターン)＆毎ターンHP回復状態を付与[{0}](3ターン)",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00603.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "skillSvts": [{
+    "svtId": 306500,
+    "num": 2,
+    "priority": 1,
+    "condLimitCount": 1
+  }],
+  "functions": [{
+    "funcId": 477,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 30
+    }, {
+      "Value": 32
+    }, {
+      "Value": 34
+    }, {
+      "Value": 36
+    }, {
+      "Value": 38
+    }, {
+      "Value": 40
+    }, {
+      "Value": 42
+    }, {
+      "Value": 44
+    }, {
+      "Value": 46
+    }, {
+      "Value": 50
+    }]
+  }, {
+    "funcId": 216,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 2,
+      "Count": -1,
+      "Value": 300
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 206,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 254,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 315,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 1000
+    }, {
+      "Value": 1100
+    }, {
+      "Value": 1200
+    }, {
+      "Value": 1300
+    }, {
+      "Value": 1400
+    }, {
+      "Value": 1500
+    }, {
+      "Value": 1600
+    }, {
+      "Value": 1700
+    }, {
+      "Value": 1800
+    }, {
+      "Value": 2000
+    }]
+  }]
+}, {
+  "id": 2738650,
+  "name": "祈りの果ての果て EX",
+  "ruby": "いのりのはてのはて",
+  "unmodifiedDetail": "味方単体のスキルチャージを1進める＆宝具使用時のチャージ段階を1段階引き上げる状態を付与(1回・3ターン)＆「毎ターン自身に宝具使用時のチャージ段階を1段階引き上げる状態を付与(1回・3ターン)する状態」を付与(3ターン) ＋ 自身のNPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00609.png",
+  "coolDown": [9, 9, 9, 9, 9, 8, 8, 8, 8, 7],
+  "skillSvts": [{
+    "svtId": 306500,
+    "num": 3,
+    "priority": 1,
+    "condLimitCount": 3
+  }],
+  "functions": [{
+    "funcId": 501,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 756,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": 1,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23683,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 970986,
+      "Value2": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }, {
+      "Value": 3200
+    }, {
+      "Value": 3400
+    }, {
+      "Value": 3600
+    }, {
+      "Value": 3800
+    }, {
+      "Value": 4000
+    }, {
+      "Value": 4200
+    }, {
+      "Value": 4400
+    }, {
+      "Value": 4600
+    }, {
+      "Value": 5000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2739650,
+  "name": "召喚術（サンタ） EX",
+  "ruby": "しょうかんじゅつ（さんた）",
+  "unmodifiedDetail": "自身がフィールドにいる間、〔サンタ〕特性の味方全体のクリティカル威力をアップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00303.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23680,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100,
+      "OnField": 1
+    }]
+  }]
+}, {
+  "id": 2740650,
+  "name": "陣地作成（クリスマス） EX",
+  "ruby": "じんちさくせい（くりすます）",
+  "unmodifiedDetail": "自身がフィールドにいる間、〔サンタ〕特性の味方全体の攻撃力をアップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00104.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23677,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100,
+      "OnField": 1
+    }]
+  }]
+}, {
+  "id": 2741550,
+  "name": "クラップ・ユア・ハンズ A",
+  "ruby": "くらっぷ・ゆあ・はんず",
+  "unmodifiedDetail": "味方全体のArtsカード性能をアップ[{0}](3ターン)＆Busterカード性能をアップ[{0}](3ターン) ＋ 自身に毎ターンスター獲得状態を付与[{0}](3ターン)＆「毎ターン味方全体のNPを増やす＆弱体状態を1つ解除する状態」を付与(3ターン)",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00315.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "skillSvts": [{
+    "svtId": 506100,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 116,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100
+    }, {
+      "Value": 110
+    }, {
+      "Value": 120
+    }, {
+      "Value": 130
+    }, {
+      "Value": 140
+    }, {
+      "Value": 150
+    }, {
+      "Value": 160
+    }, {
+      "Value": 170
+    }, {
+      "Value": 180
+    }, {
+      "Value": 200
+    }]
+  }, {
+    "funcId": 125,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100
+    }, {
+      "Value": 110
+    }, {
+      "Value": 120
+    }, {
+      "Value": 130
+    }, {
+      "Value": 140
+    }, {
+      "Value": 150
+    }, {
+      "Value": 160
+    }, {
+      "Value": 170
+    }, {
+      "Value": 180
+    }, {
+      "Value": 200
+    }]
+  }, {
+    "funcId": 334,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 5
+    }, {
+      "Value": 6
+    }, {
+      "Value": 7
+    }, {
+      "Value": 8
+    }, {
+      "Value": 9
+    }, {
+      "Value": 10
+    }, {
+      "Value": 11
+    }, {
+      "Value": 12
+    }, {
+      "Value": 13
+    }, {
+      "Value": 15
+    }]
+  }, {
+    "funcId": 215,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23684,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 970987,
+      "Value2": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23685,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 970987,
+      "Value2": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 472,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2742450,
+  "name": "クネヒト・ループレヒト B",
+  "ruby": "くねひと・るーぷれひと",
+  "unmodifiedDetail": "味方単体のスター集中度をアップ[{0}](3ターン)＆クリティカル威力をアップ[{0}](3ターン) ＋ スターを獲得[{0}] ＋ 自身のNPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00311.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "skillSvts": [{
+    "svtId": 506100,
+    "num": 2,
+    "priority": 1,
+    "condLimitCount": 1
+  }],
+  "functions": [{
+    "funcId": 369,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 30000
+    }, {
+      "Value": 32000
+    }, {
+      "Value": 34000
+    }, {
+      "Value": 36000
+    }, {
+      "Value": 38000
+    }, {
+      "Value": 40000
+    }, {
+      "Value": 42000
+    }, {
+      "Value": 44000
+    }, {
+      "Value": 46000
+    }, {
+      "Value": 50000
+    }]
+  }, {
+    "funcId": 219,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 300
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 204,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 300
+    }, {
+      "Value": 320
+    }, {
+      "Value": 340
+    }, {
+      "Value": 360
+    }, {
+      "Value": 380
+    }, {
+      "Value": 400
+    }, {
+      "Value": 420
+    }, {
+      "Value": 440
+    }, {
+      "Value": 460
+    }, {
+      "Value": 500
+    }]
+  }, {
+    "funcId": 476,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 5
+    }, {
+      "Value": 6
+    }, {
+      "Value": 7
+    }, {
+      "Value": 8
+    }, {
+      "Value": 9
+    }, {
+      "Value": 10
+    }, {
+      "Value": 11
+    }, {
+      "Value": 12
+    }, {
+      "Value": 13
+    }, {
+      "Value": 15
+    }]
+  }, {
+    "funcId": 215,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 2,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 2000
+    }, {
+      "Value": 2100
+    }, {
+      "Value": 2200
+    }, {
+      "Value": 2300
+    }, {
+      "Value": 2400
+    }, {
+      "Value": 2500
+    }, {
+      "Value": 2600
+    }, {
+      "Value": 2700
+    }, {
+      "Value": 2800
+    }, {
+      "Value": 3000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2743650,
+  "name": "アンチクリスマス EX",
+  "ruby": "あんちくりすます",
+  "unmodifiedDetail": "敵全体の強化状態を解除＆クリティカル発生率をダウン[{0}](3ターン) ＋ 自身の攻撃力をアップ[{0}](3ターン)＆NP獲得量をアップ[{0}](3ターン)",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00512.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "skillSvts": [{
+    "svtId": 506100,
+    "num": 3,
+    "priority": 1,
+    "condLimitCount": 3
+  }],
+  "functions": [{
+    "funcId": 723,
+    "svals": [{
+      "Rate": 1000
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 227,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 308,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 146,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 337,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
     }]
   }, {
     "funcId": 470,
