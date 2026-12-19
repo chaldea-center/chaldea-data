@@ -124414,6 +124414,57 @@
       "closedAt": 1798689599
     }, {
       "id": 94165403,
+      "name": "第三節『そして、降りしきる雪の中で』",
+      "type": "main",
+      "consume": 5,
+      "afterClear": "close",
+      "recommendLv": "80",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 200,
+        "objectId": 2,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
+        "type": "questClear",
+        "targetId": 94165402
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }],
+      "phases": [1, 2],
+      "phasesWithEnemies": [1],
+      "phaseScripts": [{
+        "phase": 1,
+        "scripts": [{
+          "scriptId": "9416540310",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540310.txt"
+        }]
+      }, {
+        "phase": 2,
+        "scripts": [{
+          "scriptId": "9416540320",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540320.txt"
+        }, {
+          "scriptId": "9416540321",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540321.txt"
+        }]
+      }],
+      "priority": 94165595,
+      "noticeAt": 1797584400,
+      "openedAt": 1797670800,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165404,
       "name": "",
       "type": "main",
       "consume": 5,
@@ -124428,7 +124479,7 @@
       }],
       "releaseConditions": [{
         "type": "questClear",
-        "targetId": 94165402
+        "targetId": 94165403
       }, {
         "type": "date",
         "targetId": 0,
@@ -124439,9 +124490,9 @@
         "closedMessage": "データ更新後に開放"
       }],
       "phases": [1, 2],
-      "priority": 94165595,
-      "noticeAt": 1797584400,
-      "openedAt": 1797670800,
+      "priority": 94165594,
+      "noticeAt": 1797670800,
+      "openedAt": 1797757200,
       "closedAt": 1798689599
     }, {
       "id": 94165501,
@@ -124609,12 +124660,47 @@
       "closedAt": 1798689599
     }, {
       "id": 94165506,
-      "name": "",
+      "name": "黒くつした集め 聖夜も門番は休まない",
       "type": "event",
       "flags": ["displayLoopmark"],
       "consume": 40,
       "afterClear": "repeatLast",
       "recommendLv": "80",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 12000,
+        "objectId": 100,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }],
+      "phases": [1],
+      "priority": 94165494,
+      "noticeAt": 1797584400,
+      "openedAt": 1797670800,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165507,
+      "name": "",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 40,
+      "afterClear": "repeatLast",
+      "recommendLv": "85",
       "spotId": 841401,
       "warId": 8414,
       "gifts": [{
@@ -124635,9 +124721,9 @@
         "closedMessage": "データ更新後に開放"
       }],
       "phases": [1],
-      "priority": 94165494,
-      "noticeAt": 1797584400,
-      "openedAt": 1797670800,
+      "priority": 94165493,
+      "noticeAt": 1797670800,
+      "openedAt": 1797757200,
       "closedAt": 1798689599
     }, {
       "id": 94165600,
