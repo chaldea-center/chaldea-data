@@ -124519,7 +124519,7 @@
       "closedAt": 1798689599
     }, {
       "id": 94165405,
-      "name": "",
+      "name": "第五節『彼女が戻ってくるなら』",
       "type": "main",
       "consume": 5,
       "afterClear": "close",
@@ -124531,9 +124531,59 @@
         "objectId": 2,
         "num": 1
       }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
       "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
         "type": "questClear",
         "targetId": 94165404
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }],
+      "phases": [1, 2],
+      "phaseScripts": [{
+        "phase": 1,
+        "scripts": [{
+          "scriptId": "9416540510",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540510.txt"
+        }]
+      }, {
+        "phase": 2,
+        "scripts": [{
+          "scriptId": "9416540520",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540520.txt"
+        }, {
+          "scriptId": "9416540521",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540521.txt"
+        }]
+      }],
+      "priority": 94165592,
+      "noticeAt": 1797757200,
+      "openedAt": 1797843600,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165406,
+      "name": "",
+      "type": "main",
+      "consume": 5,
+      "afterClear": "close",
+      "recommendLv": "75",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 200,
+        "objectId": 2,
+        "num": 1
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 94165405
       }, {
         "type": "date",
         "targetId": 0,
@@ -124543,10 +124593,10 @@
         "targetId": 0,
         "closedMessage": "データ更新後に開放"
       }],
-      "phases": [1, 2],
-      "priority": 94165592,
-      "noticeAt": 1797757200,
-      "openedAt": 1797843600,
+      "phases": [1],
+      "priority": 94165591,
+      "noticeAt": 1797843600,
+      "openedAt": 1797930000,
       "closedAt": 1798689599
     }, {
       "id": 94165490,
@@ -124836,7 +124886,7 @@
       "closedAt": 1798689599
     }, {
       "id": 94165508,
-      "name": "",
+      "name": "黒くつした集め 迫真の王様劇",
       "type": "event",
       "flags": ["displayLoopmark"],
       "consume": 40,
@@ -124848,6 +124898,42 @@
         "id": 12000,
         "objectId": 100,
         "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
+      "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
+        "type": "questClear",
+        "targetId": 1000011
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }],
+      "phases": [1],
+      "phasesWithEnemies": [1],
+      "priority": 94165492,
+      "noticeAt": 1797757200,
+      "openedAt": 1797843600,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165509,
+      "name": "",
+      "type": "event",
+      "flags": ["displayLoopmark"],
+      "consume": 40,
+      "afterClear": "repeatLast",
+      "recommendLv": "90+",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 327,
+        "objectId": 3,
+        "num": 100
       }],
       "releaseConditions": [{
         "type": "questClear",
@@ -124862,9 +124948,9 @@
         "closedMessage": "データ更新後に開放"
       }],
       "phases": [1],
-      "priority": 94165492,
-      "noticeAt": 1797757200,
-      "openedAt": 1797843600,
+      "priority": 94165491,
+      "noticeAt": 1797843600,
+      "openedAt": 1797930000,
       "closedAt": 1798689599
     }, {
       "id": 94165600,
