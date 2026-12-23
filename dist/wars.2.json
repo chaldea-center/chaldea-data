@@ -124615,7 +124615,7 @@
       "closedAt": 1798689599
     }, {
       "id": 94165407,
-      "name": "",
+      "name": "第七節『淡い雪』",
       "type": "main",
       "consume": 5,
       "afterClear": "close",
@@ -124623,19 +124623,43 @@
       "spotId": 841401,
       "warId": 8414,
       "giftIcon": "https://static.atlasacademy.io/JP/Items/3.png",
+      "gifts": [{
+        "id": 94165430,
+        "objectId": 7999,
+        "num": 1
+      }, {
+        "id": 94165430,
+        "type": "eventSvtGet",
+        "objectId": 506100,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
       "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
         "type": "questClear",
         "targetId": 94165406
       }, {
         "type": "date",
         "targetId": 0,
         "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
-      }, {
-        "type": "forceFalse",
-        "targetId": 0,
-        "closedMessage": "データ更新後に開放"
       }],
       "phases": [1],
+      "phasesWithEnemies": [1],
+      "phaseScripts": [{
+        "phase": 1,
+        "scripts": [{
+          "scriptId": "9416540710",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540710.txt"
+        }, {
+          "scriptId": "9416540711",
+          "script": "https://static.atlasacademy.io/JP/Script/94/9416/9416540711.txt"
+        }]
+      }],
       "priority": 94165590,
       "noticeAt": 1797930000,
       "openedAt": 1798016400,
@@ -125000,7 +125024,7 @@
       "closedAt": 1798689599
     }, {
       "id": 94165510,
-      "name": "",
+      "name": "黒くつした集め 尽きせぬ祝宴",
       "type": "event",
       "flags": ["displayLoopmark"],
       "consume": 40,
@@ -125013,19 +125037,23 @@
         "objectId": 3,
         "num": 200
       }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
       "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
         "type": "questClear",
         "targetId": 1000011
       }, {
         "type": "date",
         "targetId": 0,
         "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
-      }, {
-        "type": "forceFalse",
-        "targetId": 0,
-        "closedMessage": "データ更新後に開放"
       }],
       "phases": [1],
+      "phasesWithEnemies": [1],
       "priority": 94165490,
       "noticeAt": 1797930000,
       "openedAt": 1798016400,
@@ -125067,6 +125095,39 @@
       "priority": 94165399,
       "noticeAt": 1797498000,
       "openedAt": 1797498000,
+      "closedAt": 1798689599
+    }, {
+      "id": 94165700,
+      "name": "",
+      "type": "event",
+      "flags": ["dropFirstTimeOnly", "notRetrievable"],
+      "consume": 5,
+      "afterClear": "repeatLast",
+      "recommendLv": "90+",
+      "spotId": 841401,
+      "warId": 8414,
+      "gifts": [{
+        "id": 21701,
+        "objectId": 6999,
+        "num": 1
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000822,
+        "closedMessage": "終局特異点クリア\n＆12月24日18時00分以降に開放"
+      }, {
+        "type": "date",
+        "targetId": 0,
+        "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
+      }, {
+        "type": "forceFalse",
+        "targetId": 0,
+        "closedMessage": "データ更新後に開放"
+      }],
+      "phases": [1],
+      "priority": 94165589,
+      "noticeAt": 1798016400,
+      "openedAt": 1798102800,
       "closedAt": 1798689599
     }]
   }]
