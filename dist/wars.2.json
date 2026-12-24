@@ -125098,7 +125098,7 @@
       "closedAt": 1798689599
     }, {
       "id": 94165700,
-      "name": "",
+      "name": "【高難易度】ツインサンタ・ビッグクリスマス",
       "type": "event",
       "flags": ["dropFirstTimeOnly", "notRetrievable"],
       "consume": 5,
@@ -125111,7 +125111,14 @@
         "objectId": 6999,
         "num": 1
       }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80646
+      }],
       "releaseConditions": [{
+        "type": "none",
+        "targetId": 0
+      }, {
         "type": "questClear",
         "targetId": 1000822,
         "closedMessage": "終局特異点クリア\n＆12月24日18時00分以降に開放"
@@ -125119,12 +125126,9 @@
         "type": "date",
         "targetId": 0,
         "closedMessage": "{0}月{1}日{2:D2}時{3:D2}分に開放"
-      }, {
-        "type": "forceFalse",
-        "targetId": 0,
-        "closedMessage": "データ更新後に開放"
       }],
       "phases": [1],
+      "phasesWithEnemies": [1],
       "priority": 94165589,
       "noticeAt": 1798016400,
       "openedAt": 1798102800,
