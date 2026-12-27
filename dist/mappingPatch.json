@@ -4082,7 +4082,8 @@
       "KR": "제3절 리셋 호텔(1회차)"
     },
     "第３話　かんぱいのオウガ・パーティー！": {
-      "TW": "第３話　乾杯的食人魔．派對！"
+      "TW": "第３話　乾杯的食人魔．派對！",
+      "NA": "Episode 3: Bottoms Up! The Oni Drinking Party!"
     },
     "第４節 リセット・ホテル（２回目）": {
       "TW": "第４節 回歸飯店（第２次）",
@@ -4092,7 +4093,8 @@
       "NA": "Chapter 4: Werewolves in the Mirror"
     },
     "第４話　魔の年末進行": {
-      "TW": "第４話　魔之年末安排"
+      "TW": "第４話　魔之年末安排",
+      "NA": "Episode 4: The Dreaded Year-End Crunch"
     },
     "第５節 ブレーキング・ポイント": {
       "NA": "Chapter 5: Breaking Point"
@@ -7761,6 +7763,9 @@
     "Busterカードに刻印時のみ、刻印されたカードのクリティカル威力を10%アップ ＋ 刻印されたカードによる攻撃時にスターを1個獲得": {
       "CN": "仅当被刻印在Buster指令卡上时,被刻印的指令卡的暴击威力提升10%＋当使用被刻印的指令卡进行攻击时,获得1个暴击星"
     },
+    "Busterカードに刻印時のみ、刻印されたカードのクリティカル威力を20%アップ ＋ 刻印されたカードによる攻撃時にスターを2個獲得": {
+      "CN": "仅当被刻印在Buster指令卡上时，被刻印的指令卡暴击威力提升20% ＋ 当使用被刻印的指令卡进行攻击时，获得2个暴击星"
+    },
     "Busterカードの性能を{x0}%アップ<アサシンクラスのクラススコアサイン解放数に応じて効果アップ・最大50%>": {
       "CN": "Buster指令卡的性能提升{x0}%<效果根据暗阶的职阶星图分值星座的开放数相应提升·最大50%>"
     },
@@ -8675,6 +8680,9 @@
       "TW": "當使用被刻印的指令卡進行攻擊時，解除1個自身的毒、詛咒、灼傷狀態＋被刻印的指令卡NP獲得量提升3%",
       "KR": "각인된 카드로 공격 시 자신의 독・저주・화상 상태 1개 해제 + 각인된 카드의 NP 획득량 3% UP"
     },
+    "刻印されたカードによる攻撃時に、自身の毒・呪い・やけど状態を1つ解除 ＋ 刻印されたカードのNP獲得量を5%アップ": {
+      "CN": "当使用被刻印的指令卡进行攻击时，解除1个自身的毒·诅咒·灼伤状态 ＋ 被刻印的指令卡NP获得量提升5%"
+    },
     "刻印されたカードによる攻撃時に、自身の防御弱体状態を1つ解除 ＋ 刻印されたカードのNP獲得量を3%アップ": {
       "TW": "當使用被刻印的指令卡進行攻擊時，解除1個自身的防禦弱化狀態＋被刻印的指令卡NP獲得量提升3%",
       "NA": "Remove one DEF Debuff for yourself when attacking with the engraved Card + Increase NP Gain by 3% for the engraved Card"
@@ -8701,6 +8709,9 @@
     },
     "刻印されたカードの〔人の力を持つ敵〕に対するクリティカル威力を15%アップ": {
       "KR": "각인된 카드의 [인의 힘을 가진 적]에 대한 크리티컬 위력 15% UP"
+    },
+    "刻印されたカードの〔死霊と悪魔〕に対するクリティカル威力を20%アップ": {
+      "CN": "被刻印的指令卡对〔〔死灵〕与〔恶魔〕〕的暴击威力提升20%"
     },
     "刻印されたカードのクリティカル威力を10%アップ ＋ 刻印されたカードによる攻撃時に、敵単体のHP回復量を10%ダウン(1ターン)": {
       "TW": "被刻印的指令卡自身的爆擊威力提升10%＋當使用被刻印的指令卡進行攻擊時，敵方單體的HP恢復量降低10%(1回合)",
@@ -17209,13 +17220,32 @@
         "CN": "天使的巴扎（每日）"
       }
     },
+    "present_from_type": {
+      "22": {
+        "JP": "レシピー",
+        "CN": "配方",
+        "NA": "Recipe"
+      }
+    },
     "func_type": {
       "subBattlePoint": {
         "CN": "减少战斗点数",
         "NA": "Reduce Battle Point"
       },
       "addStateUserEquipSkillAvailable": {},
-      "addStateShortUserEquipSkillAvailable": {}
+      "addStateShortUserEquipSkillAvailable": {},
+      "setNp": {},
+      "setNpturn": {}
+    },
+    "buff_type": {
+      "bufftype252": {
+        "CN": "零 NP／零充能可发动宝具",
+        "NA": "Can Use NP at 0% NP or Zero Charge"
+      },
+      "enemyTurnEndFunction": {
+        "CN": "敌方回合结束时发动技能",
+        "NA": "Trigger Skill at End of Enemy Turn"
+      }
     }
   },
   "misc": {
@@ -17227,6 +17257,31 @@
       }
     },
     "Function": {
+      "TriggeredTargetNpRange": {
+        "JP": "対象のNPゲージ",
+        "CN": "目标NP",
+        "NA": "Target NP Gauge"
+      },
+      "TriggeredStarRange": {
+        "JP": "スター数",
+        "CN": "暴击星",
+        "NA": "Critical Stars"
+      },
+      "CheckSelectedNpRange": {
+        "JP": "宝具カード選択時のNPゲージ",
+        "CN": "选宝具时的NP",
+        "NA": "NP Gauge at NP Card Selection"
+      },
+      "TriggeredTargetNpTurnRange": {
+        "JP": "対象のチャージ数",
+        "CN": "目标充能",
+        "NA": "Target Charge"
+      },
+      "CheckSelectedNpTurnRange": {
+        "JP": "宝具発動前のチャージ数",
+        "CN": "宝具发动前的充能",
+        "NA": "Charge Before NP Activation"
+      },
       "condGrantorRelativePosition_positive": {
         "JP": "付与者の前方にのみ位置する{0}番目の味方",
         "CN": "仅位于技能发动者前方的第{0}位己方",
