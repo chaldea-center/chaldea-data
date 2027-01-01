@@ -11423,6 +11423,23 @@
     }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
   }]
 }, {
+  "id": 80552,
+  "name": "道具作成 A++",
+  "ruby": "どうぐさくせい",
+  "unmodifiedDetail": "自身の弱体付与成功率をアップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00103.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 373,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 115
+    }]
+  }]
+}, {
   "id": 80650,
   "name": "道具作成 EX",
   "ruby": "どうぐさくせい",
@@ -113574,6 +113591,28 @@
     }]
   }]
 }, {
+  "id": 970978,
+  "name": "",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [1],
+  "functions": [{
+    "funcId": 9021,
+    "svals": [{
+      "Rate": 5000,
+      "HideMiss": 1,
+      "HideNoEffect": 1
+    }]
+  }, {
+    "funcId": 23663,
+    "svals": [{
+      "Rate": 5000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ForceSubState": 1
+    }]
+  }]
+}, {
   "id": 970986,
   "name": "",
   "type": "active",
@@ -113607,6 +113646,197 @@
       "Rate": 1000,
       "Value": 0,
       "Value2": 1
+    }]
+  }]
+}, {
+  "id": 970988,
+  "name": "",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [1],
+  "functions": [{
+    "funcId": 7945,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "TriggeredTargetNpRange": "<=99"
+    }]
+  }, {
+    "funcId": 7945,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "TriggeredTargetNpTurnRange": "<=4"
+    }]
+  }, {
+    "funcId": 23731,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredFuncPosition": 1,
+      "TriggeredTargetNpRange": "<=9"
+    }]
+  }, {
+    "funcId": 708,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredFuncPosition": 1,
+      "TriggeredTargetNpRange": "10<="
+    }]
+  }, {
+    "funcId": 996,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredFuncPosition": 2,
+      "TriggeredTargetNpTurnRange": "1<="
+    }]
+  }, {
+    "funcId": 247,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100,
+      "TriggeredFuncPosition": 4
+    }]
+  }, {
+    "funcId": 247,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100,
+      "TriggeredFuncPosition": 5
+    }]
+  }]
+}, {
+  "id": 970989,
+  "name": "",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [1],
+  "functions": [{
+    "funcId": 7945,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "TriggeredTargetNpRange": "<=99"
+    }]
+  }, {
+    "funcId": 7945,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "TriggeredTargetNpTurnRange": "<=4"
+    }]
+  }, {
+    "funcId": 708,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredFuncPosition": 1,
+      "TriggeredTargetNpRange": "<=9"
+    }]
+  }, {
+    "funcId": 708,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredFuncPosition": 1,
+      "TriggeredTargetNpRange": "10<="
+    }]
+  }, {
+    "funcId": 996,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredFuncPosition": 2,
+      "TriggeredTargetNpTurnRange": "1<="
+    }]
+  }, {
+    "funcId": 247,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100,
+      "TriggeredFuncPosition": 4,
+      "ExtendBuffHalfTurnInOpponentTurn": 1
+    }]
+  }, {
+    "funcId": 247,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 100,
+      "TriggeredFuncPosition": 5,
+      "ExtendBuffHalfTurnInOpponentTurn": 1
+    }]
+  }]
+}, {
+  "id": 970990,
+  "name": "",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+  "functions": [{
+    "funcId": 440,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }, {
+      "Value": 3300
+    }, {
+      "Value": 3600
+    }, {
+      "Value": 3900
+    }, {
+      "Value": 4200
+    }, {
+      "Value": 4500
+    }, {
+      "Value": 4800
+    }, {
+      "Value": 5100
+    }, {
+      "Value": 5400
+    }, {
+      "Value": 6000
     }]
   }]
 }, {
@@ -258925,6 +259155,319 @@
     }]
   }]
 }, {
+  "id": 995534,
+  "name": "羊飼いの王",
+  "ruby": "ひつじかいのおう",
+  "unmodifiedDetail": "刻印されたカードによる攻撃時にスターを1個獲得 ＋ 刻印されたカードに〔巨人〕特攻効果を10%付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00603.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 21636,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 995551,
+      "Value2": 1,
+      "ShowState": -1
+    }]
+  }, {
+    "funcId": 6434,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100,
+      "ShowState": 1
+    }]
+  }]
+}, {
+  "id": 995535,
+  "name": "スノー・クラフト",
+  "ruby": "-",
+  "unmodifiedDetail": "自身の被ダメージを300カットする状態を付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00400.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9312750,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 274,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 300
+    }]
+  }]
+}, {
+  "id": 995537,
+  "name": "概念礼装EXPカード：羊を数える",
+  "ruby": "-",
+  "unmodifiedDetail": "効果なし",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9810230,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 3643,
+    "svals": [{}]
+  }]
+}, {
+  "id": 995539,
+  "name": "クライン・ゲート",
+  "ruby": "-",
+  "unmodifiedDetail": "[servantName 506200](キャスター)装備時のみ、自身の宝具威力を30%アップ＆「NPが0%の時、攻撃時のダメージ前に自身の攻撃力を20%アップ(1回)する状態」を付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00515.png",
+  "coolDown": [0],
+  "actIndividuality": [{
+    "id": 506200
+  }],
+  "skillSvts": [{
+    "svtId": 9312780,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 248,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 300
+    }]
+  }, {
+    "funcId": 23736,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 995563,
+      "Value2": 1
+    }]
+  }, {
+    "funcId": 23737,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 995564,
+      "Value2": 1
+    }]
+  }]
+}, {
+  "id": 995541,
+  "name": "厄除けの一矢",
+  "ruby": "-",
+  "unmodifiedDetail": "自身のNPを50%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆弱体耐性を5%アップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00601.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409840,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 461,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 5000
+    }]
+  }, {
+    "funcId": 22722,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 1
+    }]
+  }, {
+    "funcId": 388,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 50
+    }]
+  }]
+}, {
+  "id": 995542,
+  "name": "厄除けの一矢",
+  "ruby": "-",
+  "unmodifiedDetail": "自身のNPを60%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆弱体耐性を10%アップ[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00601.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409840,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 461,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 6000
+    }]
+  }, {
+    "funcId": 22722,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 1
+    }]
+  }, {
+    "funcId": 388,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100
+    }]
+  }]
+}, {
+  "id": 995543,
+  "name": "明くる年の此方から",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に毎ターンNP4%獲得状態を付与＆クリティカル威力を5%アップ＆スター集中度を50%アップ",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00607.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409850,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 324,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 400
+    }]
+  }, {
+    "funcId": 199,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 50
+    }]
+  }, {
+    "funcId": 364,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 500
+    }]
+  }]
+}, {
+  "id": 995544,
+  "name": "明くる年の此方から",
+  "ruby": "-",
+  "unmodifiedDetail": "自身に毎ターンNP5%獲得状態を付与＆クリティカル威力を10%アップ＆スター集中度を100%アップ[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00607.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409850,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 324,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 500
+    }]
+  }, {
+    "funcId": 199,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 100
+    }]
+  }, {
+    "funcId": 364,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 1000
+    }]
+  }]
+}, {
+  "id": 995545,
+  "name": "子羊たちの沈黙",
+  "ruby": "-",
+  "unmodifiedDetail": "クエストクリアで得られるQPを2027増やす",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00201.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409860,
+    "num": 1,
+    "priority": 1,
+    "strengthStatus": 1
+  }],
+  "functions": [{
+    "funcId": 91,
+    "svals": [{
+      "AddCount": 2027
+    }]
+  }]
+}, {
+  "id": 995546,
+  "name": "子羊たちの沈黙",
+  "ruby": "-",
+  "unmodifiedDetail": "クエストクリアで得られるQPを2027増やす ＋ 自身の強化解除耐性を2.7%アップ[最大解放]",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00201.png",
+  "coolDown": [0],
+  "skillSvts": [{
+    "svtId": 9409860,
+    "num": 1,
+    "priority": 2,
+    "strengthStatus": 99,
+    "condLimitCount": 4
+  }],
+  "functions": [{
+    "funcId": 91,
+    "svals": [{
+      "AddCount": 2027
+    }]
+  }, {
+    "funcId": 2084,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 27
+    }]
+  }]
+}, {
   "id": 995549,
   "name": "",
   "type": "passive",
@@ -258950,6 +259493,51 @@
     "svals": [{
       "Rate": 1000,
       "Value": 2
+    }]
+  }]
+}, {
+  "id": 995551,
+  "name": "",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 475,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }]
+  }]
+}, {
+  "id": 995563,
+  "name": "",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 146,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 200,
+      "TriggeredTargetNpRange": "<=0"
+    }]
+  }]
+}, {
+  "id": 995564,
+  "name": "",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 146,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 200,
+      "CheckSelectedNpRange": "<=0"
     }]
   }]
 }, {
@@ -327107,6 +327695,683 @@
     }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
   }]
 }, {
+  "id": 2744150,
+  "name": "魔法使い（疑似） E",
+  "ruby": "まほうつかい（ぎじ）",
+  "unmodifiedDetail": "自身に「通常攻撃時にNPが100%未満の時、自身のNPを10%消費する【デメリット】＆NPを10%消費できた時、自身の宝具威力をアップ(3ターン)する状態」を付与",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00515.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23727,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 970988,
+      "Value2": 1
+    }]
+  }, {
+    "funcId": 23728,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 970988,
+      "Value2": 1
+    }]
+  }]
+}, {
+  "id": 2745650,
+  "name": "穴の空いた宇宙 EX",
+  "ruby": "あなのあいたうちゅう",
+  "unmodifiedDetail": "自身に「ターン終了時にNPが100%未満の時、自身のNPを10%消費する【デメリット】＆NPを10%消費できた時、自身の宝具威力をアップ(3ターン)する状態」を付与＆スコア効果によるバトル開始時NP獲得効果を宝具威力アップ効果(1回)に変化させる",
+  "type": "passive",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00321.png",
+  "coolDown": [0],
+  "functions": [{
+    "funcId": 23729,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 970989,
+      "Value2": 1
+    }]
+  }, {
+    "funcId": 23730,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 970989,
+      "Value2": 1
+    }]
+  }]
+}, {
+  "id": 2746650,
+  "name": "人形師 EX",
+  "ruby": "にんぎょうし",
+  "unmodifiedDetail": "自身の宝具カードのタイプを選択した味方の宝具カードのタイプに変化させる(3ターン)＆選択した味方の宝具効果タイプによって異なる効果を得る<攻撃宝具の場合、攻撃力をアップ(3ターン)・補助宝具の場合、宝具使用時のチャージ段階を2段階引き上げる状態を付与(1回・3ターン)>＆NPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00829.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "script": {
+    "condBranchSkillInfo": [{
+      "condType": "condType3",
+      "condValue": [1],
+      "skillId": 2746675,
+      "detailText": "攻撃力アップ",
+      "iconBuffId": 126
+    }, {
+      "condType": "condType3",
+      "condValue": [0],
+      "skillId": 2746700,
+      "detailText": "オーバーチャージ段階UP",
+      "iconBuffId": 227
+    }, {
+      "condType": "none",
+      "skillId": 2746725
+    }]
+  },
+  "skillSvts": [{
+    "svtId": 506200,
+    "num": 1,
+    "priority": 1
+  }],
+  "functions": [{
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }, {
+      "Value": 3200
+    }, {
+      "Value": 3400
+    }, {
+      "Value": 3600
+    }, {
+      "Value": 3800
+    }, {
+      "Value": 4000
+    }, {
+      "Value": 4200
+    }, {
+      "Value": 4400
+    }, {
+      "Value": 4600
+    }, {
+      "Value": 5000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2746675,
+  "name": "人形師 EX",
+  "ruby": "にんぎょうし",
+  "unmodifiedDetail": "自身の宝具カードのタイプを選択した味方の宝具カードのタイプに変化させる(3ターン)＆選択した味方の宝具効果タイプによって異なる効果を得る<攻撃宝具の場合、攻撃力をアップ(3ターン)・補助宝具の場合、宝具使用時のチャージ段階を2段階引き上げる状態を付与(1回・3ターン)>＆NPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00829.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "functions": [{
+    "funcId": 23670,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 146,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }, {
+      "Value": 3200
+    }, {
+      "Value": 3400
+    }, {
+      "Value": 3600
+    }, {
+      "Value": 3800
+    }, {
+      "Value": 4000
+    }, {
+      "Value": 4200
+    }, {
+      "Value": 4400
+    }, {
+      "Value": 4600
+    }, {
+      "Value": 5000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2746700,
+  "name": "人形師 EX",
+  "ruby": "にんぎょうし",
+  "unmodifiedDetail": "自身の宝具カードのタイプを選択した味方の宝具カードのタイプに変化させる(3ターン)＆選択した味方の宝具効果タイプによって異なる効果を得る<攻撃宝具の場合、攻撃力をアップ(3ターン)・補助宝具の場合、宝具使用時のチャージ段階を2段階引き上げる状態を付与(1回・3ターン)>＆NPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00829.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "functions": [{
+    "funcId": 23670,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 754,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": 1,
+      "Value": 2
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }, {
+      "Value": 3200
+    }, {
+      "Value": 3400
+    }, {
+      "Value": 3600
+    }, {
+      "Value": 3800
+    }, {
+      "Value": 4000
+    }, {
+      "Value": 4200
+    }, {
+      "Value": 4400
+    }, {
+      "Value": 4600
+    }, {
+      "Value": 5000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2746725,
+  "name": "人形師 EX",
+  "ruby": "にんぎょうし",
+  "unmodifiedDetail": "自身の宝具カードのタイプを選択した味方の宝具カードのタイプに変化させる(3ターン)＆選択した味方の宝具効果タイプによって異なる効果を得る<攻撃宝具の場合、攻撃力をアップ(3ターン)・補助宝具の場合、宝具使用時のチャージ段階を2段階引き上げる状態を付与(1回・3ターン)>＆NPを増やす[{0}]",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00829.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "functions": [{
+    "funcId": 23670,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23669,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 460,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000
+    }, {
+      "Value": 3200
+    }, {
+      "Value": 3400
+    }, {
+      "Value": 3600
+    }, {
+      "Value": 3800
+    }, {
+      "Value": 4000
+    }, {
+      "Value": 4200
+    }, {
+      "Value": 4400
+    }, {
+      "Value": 4600
+    }, {
+      "Value": 5000
+    }]
+  }, {
+    "funcId": 470,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 2747550,
+  "name": "攻性擬躰 A",
+  "ruby": "こうせいぎたい",
+  "unmodifiedDetail": "味方単体の攻撃力をアップ[{0}](3ターン)＆Quickカード性能をアップ[{0}](3ターン)＆Artsカード性能をアップ[{0}](3ターン)＆Busterカード性能をアップ[{0}](3ターン)＆クリティカル威力をアップ[{0}](3ターン)＆NPを増やす[{0}]＆HPを3000減らす【デメリット】＆「敵ターン終了後に自身のHPを回復[{0}]する状態」を付与(1ターン)",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00300.png",
+  "coolDown": [9, 9, 9, 9, 9, 8, 8, 8, 8, 7],
+  "skillSvts": [{
+    "svtId": 506200,
+    "num": 2,
+    "priority": 1,
+    "condLimitCount": 1
+  }],
+  "functions": [{
+    "funcId": 149,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 104,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 113,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 122,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {
+      "Value": 210
+    }, {
+      "Value": 220
+    }, {
+      "Value": 230
+    }, {
+      "Value": 240
+    }, {
+      "Value": 250
+    }, {
+      "Value": 260
+    }, {
+      "Value": 270
+    }, {
+      "Value": 280
+    }, {
+      "Value": 300
+    }]
+  }, {
+    "funcId": 204,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 300
+    }, {
+      "Value": 320
+    }, {
+      "Value": 340
+    }, {
+      "Value": 360
+    }, {
+      "Value": 380
+    }, {
+      "Value": 400
+    }, {
+      "Value": 420
+    }, {
+      "Value": 440
+    }, {
+      "Value": 460
+    }, {
+      "Value": 500
+    }]
+  }, {
+    "funcId": 463,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 2000
+    }, {
+      "Value": 2100
+    }, {
+      "Value": 2200
+    }, {
+      "Value": 2300
+    }, {
+      "Value": 2400
+    }, {
+      "Value": 2500
+    }, {
+      "Value": 2600
+    }, {
+      "Value": 2700
+    }, {
+      "Value": 2800
+    }, {
+      "Value": 3000
+    }]
+  }, {
+    "funcId": 471,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 21494,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 3000
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23732,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": -1,
+      "Value": 970990,
+      "Value2": 1
+    }, {
+      "Value2": 2
+    }, {
+      "Value2": 3
+    }, {
+      "Value2": 4
+    }, {
+      "Value2": 5
+    }, {
+      "Value2": 6
+    }, {
+      "Value2": 7
+    }, {
+      "Value2": 8
+    }, {
+      "Value2": 9
+    }, {
+      "Value2": 10
+    }]
+  }]
+}, {
+  "id": 2748650,
+  "name": "底の開いた宇宙 EX",
+  "ruby": "そこのあいたうちゅう",
+  "unmodifiedDetail": "自身のNPを20%消費する【デメリット】＆NPを20%消費できた時、自身の宝具威力をアップ(3ターン) ＋ 自身のNPが0%の時、自身に〔暗黒詐称〕状態<NPが0%の時に宝具を使用可能にする状態>を付与(1ターン)＆NPを獲得できない状態を付与(1ターン)<強化扱い・宝具使用で解除> ＋ 自身のNPが0%でない時、自身を除く味方全体のNPを増やす＆自身のNPを0%にする【デメリット】 ＋ 自身の強化解除耐性をアップ[{0}](3ターン)",
+  "type": "active",
+  "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00830.png",
+  "coolDown": [8, 8, 8, 8, 8, 7, 7, 7, 7, 6],
+  "skillSvts": [{
+    "svtId": 506200,
+    "num": 3,
+    "priority": 1,
+    "condLimitCount": 3
+  }],
+  "functions": [{
+    "funcId": 708,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 2000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredTargetNpRange": "<=19"
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 708,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 2000,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredTargetNpRange": "20<="
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 996,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 1,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredTargetNpTurnRange": "1<="
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 248,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200,
+      "TriggeredFuncPosition": 2
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 248,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200,
+      "TriggeredFuncPosition": 3
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23666,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": -1,
+      "TriggeredTargetNpRange": "<=0"
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23667,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": -1,
+      "TriggeredTargetNpTurnRange": "<=0"
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23734,
+    "svals": [{
+      "Rate": 5000,
+      "Turn": 1,
+      "Count": -1,
+      "Value": 0,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "TriggeredTargetNpRange": "<=0"
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 7945,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "TriggeredTargetNpRange": "1<="
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 7945,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": 1,
+      "Value": 9999,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "TriggeredTargetNpTurnRange": "1<="
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5877,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000,
+      "TriggeredFuncPosition": 9
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 1110,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 1,
+      "TriggeredFuncPosition": 10
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23664,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 0,
+      "TriggeredFuncPosition": 9
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23665,
+    "svals": [{
+      "Rate": 5000,
+      "Value": 0,
+      "TriggeredFuncPosition": 10
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 2086,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 500
+    }, {
+      "Value": 550
+    }, {
+      "Value": 600
+    }, {
+      "Value": 650
+    }, {
+      "Value": 700
+    }, {
+      "Value": 750
+    }, {
+      "Value": 800
+    }, {
+      "Value": 850
+    }, {
+      "Value": 900
+    }, {
+      "Value": 1000
+    }]
+  }, {
+    "funcId": 23668,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 970978,
+      "Value2": 1,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "UnSubState": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23662,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": -1,
+      "Value": 10059,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1,
+      "ForceAddState": 1,
+      "UnSubState": 1
+    }, {}, {}, {}, {}, {}, {}, {}, {}, {}]
+  }]
+}, {
   "id": 3001000,
   "name": "追撃技巧向上",
   "unmodifiedDetail": "自身のExtra Attackカードの性能を{{1:Value:m}}%アップする[{0}]",
@@ -333721,7 +334986,7 @@
       "CondParamRangeTargetId": [5]
     }]
   }, {
-    "funcId": 459,
+    "funcId": 30440,
     "svals": [{
       "Rate": 1000,
       "Value": 0,
@@ -333730,6 +334995,21 @@
       "CondParamRangeType": 2,
       "CondParamRangeMaxCount": 200,
       "CondParamRangeMaxValue": 1000,
+      "CondParamRangeTargetId": [5]
+    }]
+  }, {
+    "funcId": 30442,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 0,
+      "ShowState": 1,
+      "SetPassiveFrame": 1,
+      "NotExecOnTransform": 1,
+      "CondParamRangeType": 2,
+      "CondParamRangeMaxCount": 200,
+      "CondParamRangeMaxValue": 100,
       "CondParamRangeTargetId": [5]
     }]
   }]
@@ -334145,10 +335425,21 @@
   "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00601.png",
   "coolDown": [0],
   "functions": [{
-    "funcId": 460,
+    "funcId": 30441,
     "svals": [{
       "Rate": 1000,
       "Value": 3000,
+      "NotExecOnTransform": 1
+    }]
+  }, {
+    "funcId": 30443,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": -1,
+      "Count": 1,
+      "Value": 300,
+      "ShowState": 1,
+      "SetPassiveFrame": 1,
       "NotExecOnTransform": 1
     }]
   }]

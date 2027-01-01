@@ -85984,6 +85984,709 @@
     "svals5": [{}, {}, {}, {}, {}]
   }]
 }, {
+  "id": 506201,
+  "card": "1",
+  "name": "伽藍の堂",
+  "ruby": "アンフレームド・スカー・レッド",
+  "icon": "https://static.atlasacademy.io/JP/Servants/Commands/506200/card_servant_np.png",
+  "rank": "EX",
+  "type": "対界宝具",
+  "effectFlags": ["attackEnemyAll"],
+  "unmodifiedDetail": "自身が〔暗黒詐称〕状態の時、敵全体の強化状態を解除＆敵全体のチャージを減らし、減らせた量に応じたNPを獲得する ＋ 敵全体に強力な〔天の力を持つ敵〕特攻攻撃[{0}]<オーバーチャージで特攻威力アップ>＆防御力をダウン(3ターン) ＋ スターを獲得",
+  "npGain": {
+    "buster": [42, 42, 42, 42, 42],
+    "arts": [42, 42, 42, 42, 42],
+    "quick": [42, 42, 42, 42, 42],
+    "extra": [42, 42, 42, 42, 42],
+    "defence": [300, 300, 300, 300, 300],
+    "np": [42, 42, 42, 42, 42]
+  },
+  "npDistribution": [4, 9, 14, 19, 23, 31],
+  "individuality": [{
+    "id": 3002
+  }, {
+    "id": 4001
+  }, {
+    "id": 4007
+  }, {
+    "id": 4101
+  }],
+  "npSvts": [{
+    "svtId": 506200,
+    "priority": 506201,
+    "damage": [4, 9, 14, 19, 23, 31],
+    "card": "1"
+  }],
+  "script": {
+    "tdTypeChangeIDs": [506201, 506299, 506298]
+  },
+  "functions": [{
+    "funcId": 23733,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": -1,
+      "Value": 0,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23735,
+    "svals": [{
+      "Rate": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 723,
+    "svals": [{
+      "Rate": 1000,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5042,
+    "svals": [{
+      "Rate": 1000,
+      "DependFuncId": 474,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1,
+      "DependFunc": {
+        "funcId": 474,
+        "funcType": "delayNpturn",
+        "funcTargetType": "enemyAll",
+        "funcTargetTeam": "enemy",
+        "funcPopupText": "チャージ減少"
+      },
+      "DependFuncVals": {
+        "Rate": 1000,
+        "Value": 1,
+        "Value2": 1000
+      }
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5044,
+    "svals": [{
+      "Rate": 1000,
+      "DependFuncId": 469,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1,
+      "DependFunc": {
+        "funcId": 469,
+        "funcType": "lossNp",
+        "funcTargetType": "enemyAll",
+        "funcTargetTeam": "player",
+        "funcPopupText": "NP減少"
+      },
+      "DependFuncVals": {
+        "Rate": 1000,
+        "Value": 2000,
+        "Value2": 100
+      }
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 17,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 4500,
+      "Target": 200,
+      "Correction": 1500
+    }, {
+      "Value": 6000
+    }, {
+      "Value": 6750
+    }, {
+      "Value": 7125
+    }, {
+      "Value": 7500
+    }],
+    "svals2": [{
+      "Correction": 1625
+    }, {
+      "Value": 6000,
+      "Correction": 1625
+    }, {
+      "Value": 6750,
+      "Correction": 1625
+    }, {
+      "Value": 7125,
+      "Correction": 1625
+    }, {
+      "Value": 7500,
+      "Correction": 1625
+    }],
+    "svals3": [{
+      "Correction": 1750
+    }, {
+      "Value": 6000,
+      "Correction": 1750
+    }, {
+      "Value": 6750,
+      "Correction": 1750
+    }, {
+      "Value": 7125,
+      "Correction": 1750
+    }, {
+      "Value": 7500,
+      "Correction": 1750
+    }],
+    "svals4": [{
+      "Correction": 1875
+    }, {
+      "Value": 6000,
+      "Correction": 1875
+    }, {
+      "Value": 6750,
+      "Correction": 1875
+    }, {
+      "Value": 7125,
+      "Correction": 1875
+    }, {
+      "Value": 7500,
+      "Correction": 1875
+    }],
+    "svals5": [{
+      "Correction": 2000
+    }, {
+      "Value": 6000,
+      "Correction": 2000
+    }, {
+      "Value": 6750,
+      "Correction": 2000
+    }, {
+      "Value": 7125,
+      "Correction": 2000
+    }, {
+      "Value": 7500,
+      "Correction": 2000
+    }]
+  }, {
+    "funcId": 197,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 476,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 20
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 215,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 2,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 506298,
+  "card": "3",
+  "name": "伽藍の堂",
+  "ruby": "アンフレームド・スカー・レッド",
+  "icon": "https://static.atlasacademy.io/JP/Servants/Commands/506200/card_servant_np.png",
+  "rank": "EX",
+  "type": "対界宝具",
+  "effectFlags": ["attackEnemyAll"],
+  "unmodifiedDetail": "自身が〔暗黒詐称〕状態の時、敵全体の強化状態を解除＆敵全体のチャージを減らし、減らせた量に応じたNPを獲得する ＋ 敵全体に強力な〔天の力を持つ敵〕特攻攻撃[{0}]<オーバーチャージで特攻威力アップ>＆防御力をダウン(3ターン) ＋ スターを獲得",
+  "npGain": {
+    "buster": [42, 42, 42, 42, 42],
+    "arts": [42, 42, 42, 42, 42],
+    "quick": [42, 42, 42, 42, 42],
+    "extra": [42, 42, 42, 42, 42],
+    "defence": [300, 300, 300, 300, 300],
+    "np": [42, 42, 42, 42, 42]
+  },
+  "npDistribution": [4, 9, 14, 19, 23, 31],
+  "individuality": [{
+    "id": 3002
+  }, {
+    "id": 4003
+  }, {
+    "id": 4007
+  }, {
+    "id": 4101
+  }],
+  "npSvts": [{
+    "svtId": 506200,
+    "num": 98,
+    "priority": 506298,
+    "damage": [4, 9, 14, 19, 23, 31],
+    "card": "3"
+  }],
+  "script": {
+    "tdTypeChangeIDs": [506201, 506299, 506298]
+  },
+  "functions": [{
+    "funcId": 23733,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": -1,
+      "Value": 0,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23735,
+    "svals": [{
+      "Rate": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 723,
+    "svals": [{
+      "Rate": 1000,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5042,
+    "svals": [{
+      "Rate": 1000,
+      "DependFuncId": 474,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1,
+      "DependFunc": {
+        "funcId": 474,
+        "funcType": "delayNpturn",
+        "funcTargetType": "enemyAll",
+        "funcTargetTeam": "enemy",
+        "funcPopupText": "チャージ減少"
+      },
+      "DependFuncVals": {
+        "Rate": 1000,
+        "Value": 1,
+        "Value2": 1000
+      }
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5044,
+    "svals": [{
+      "Rate": 1000,
+      "DependFuncId": 469,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1,
+      "DependFunc": {
+        "funcId": 469,
+        "funcType": "lossNp",
+        "funcTargetType": "enemyAll",
+        "funcTargetTeam": "player",
+        "funcPopupText": "NP減少"
+      },
+      "DependFuncVals": {
+        "Rate": 1000,
+        "Value": 2000,
+        "Value2": 100
+      }
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 17,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 6000,
+      "Target": 200,
+      "Correction": 1500
+    }, {
+      "Value": 8000
+    }, {
+      "Value": 9000
+    }, {
+      "Value": 9500
+    }, {
+      "Value": 10000
+    }],
+    "svals2": [{
+      "Correction": 1625
+    }, {
+      "Value": 8000,
+      "Correction": 1625
+    }, {
+      "Value": 9000,
+      "Correction": 1625
+    }, {
+      "Value": 9500,
+      "Correction": 1625
+    }, {
+      "Value": 10000,
+      "Correction": 1625
+    }],
+    "svals3": [{
+      "Correction": 1750
+    }, {
+      "Value": 8000,
+      "Correction": 1750
+    }, {
+      "Value": 9000,
+      "Correction": 1750
+    }, {
+      "Value": 9500,
+      "Correction": 1750
+    }, {
+      "Value": 10000,
+      "Correction": 1750
+    }],
+    "svals4": [{
+      "Correction": 1875
+    }, {
+      "Value": 8000,
+      "Correction": 1875
+    }, {
+      "Value": 9000,
+      "Correction": 1875
+    }, {
+      "Value": 9500,
+      "Correction": 1875
+    }, {
+      "Value": 10000,
+      "Correction": 1875
+    }],
+    "svals5": [{
+      "Correction": 2000
+    }, {
+      "Value": 8000,
+      "Correction": 2000
+    }, {
+      "Value": 9000,
+      "Correction": 2000
+    }, {
+      "Value": 9500,
+      "Correction": 2000
+    }, {
+      "Value": 10000,
+      "Correction": 2000
+    }]
+  }, {
+    "funcId": 197,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 476,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 20
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 215,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 2,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }]
+}, {
+  "id": 506299,
+  "card": "2",
+  "name": "伽藍の堂",
+  "ruby": "アンフレームド・スカー・レッド",
+  "icon": "https://static.atlasacademy.io/JP/Servants/Commands/506200/card_servant_np.png",
+  "rank": "EX",
+  "type": "対界宝具",
+  "effectFlags": ["attackEnemyAll"],
+  "unmodifiedDetail": "自身が〔暗黒詐称〕状態の時、敵全体の強化状態を解除＆敵全体のチャージを減らし、減らせた量に応じたNPを獲得する ＋ 敵全体に強力な〔天の力を持つ敵〕特攻攻撃[{0}]<オーバーチャージで特攻威力アップ>＆防御力をダウン(3ターン) ＋ スターを獲得",
+  "npGain": {
+    "buster": [42, 42, 42, 42, 42],
+    "arts": [42, 42, 42, 42, 42],
+    "quick": [42, 42, 42, 42, 42],
+    "extra": [42, 42, 42, 42, 42],
+    "defence": [300, 300, 300, 300, 300],
+    "np": [42, 42, 42, 42, 42]
+  },
+  "npDistribution": [4, 9, 14, 19, 23, 31],
+  "individuality": [{
+    "id": 3002
+  }, {
+    "id": 4002
+  }, {
+    "id": 4007
+  }, {
+    "id": 4101
+  }],
+  "npSvts": [{
+    "svtId": 506200,
+    "num": 99,
+    "npNum": 2,
+    "priority": 506299,
+    "damage": [4, 9, 14, 19, 23, 31],
+    "strengthStatus": 99,
+    "card": "2"
+  }],
+  "script": {
+    "tdTypeChangeIDs": [506201, 506299, 506298]
+  },
+  "functions": [{
+    "funcId": 23733,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 1,
+      "Count": -1,
+      "Value": 0,
+      "HideMiss": 1,
+      "HideNoEffect": 1,
+      "ShowState": -1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 23735,
+    "svals": [{
+      "Rate": 1000,
+      "HideMiss": 1,
+      "HideNoEffect": 1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 723,
+    "svals": [{
+      "Rate": 1000,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5042,
+    "svals": [{
+      "Rate": 1000,
+      "DependFuncId": 474,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1,
+      "DependFunc": {
+        "funcId": 474,
+        "funcType": "delayNpturn",
+        "funcTargetType": "enemyAll",
+        "funcTargetTeam": "enemy",
+        "funcPopupText": "チャージ減少"
+      },
+      "DependFuncVals": {
+        "Rate": 1000,
+        "Value": 1,
+        "Value2": 1000
+      }
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 5044,
+    "svals": [{
+      "Rate": 1000,
+      "DependFuncId": 469,
+      "DisplayLastFuncInvalidType": 1,
+      "TriggeredFuncPosition": 1,
+      "DependFunc": {
+        "funcId": 469,
+        "funcType": "lossNp",
+        "funcTargetType": "enemyAll",
+        "funcTargetTeam": "player",
+        "funcPopupText": "NP減少"
+      },
+      "DependFuncVals": {
+        "Rate": 1000,
+        "Value": 2000,
+        "Value2": 100
+      }
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 17,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 3000,
+      "Target": 200,
+      "Correction": 1500
+    }, {
+      "Value": 4000
+    }, {
+      "Value": 4500
+    }, {
+      "Value": 4750
+    }, {
+      "Value": 5000
+    }],
+    "svals2": [{
+      "Correction": 1625
+    }, {
+      "Value": 4000,
+      "Correction": 1625
+    }, {
+      "Value": 4500,
+      "Correction": 1625
+    }, {
+      "Value": 4750,
+      "Correction": 1625
+    }, {
+      "Value": 5000,
+      "Correction": 1625
+    }],
+    "svals3": [{
+      "Correction": 1750
+    }, {
+      "Value": 4000,
+      "Correction": 1750
+    }, {
+      "Value": 4500,
+      "Correction": 1750
+    }, {
+      "Value": 4750,
+      "Correction": 1750
+    }, {
+      "Value": 5000,
+      "Correction": 1750
+    }],
+    "svals4": [{
+      "Correction": 1875
+    }, {
+      "Value": 4000,
+      "Correction": 1875
+    }, {
+      "Value": 4500,
+      "Correction": 1875
+    }, {
+      "Value": 4750,
+      "Correction": 1875
+    }, {
+      "Value": 5000,
+      "Correction": 1875
+    }],
+    "svals5": [{
+      "Correction": 2000
+    }, {
+      "Value": 4000,
+      "Correction": 2000
+    }, {
+      "Value": 4500,
+      "Correction": 2000
+    }, {
+      "Value": 4750,
+      "Correction": 2000
+    }, {
+      "Value": 5000,
+      "Correction": 2000
+    }]
+  }, {
+    "funcId": 197,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 3,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 476,
+    "svals": [{
+      "Rate": 1000,
+      "Value": 20
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }, {
+    "funcId": 215,
+    "svals": [{
+      "Rate": 1000,
+      "Turn": 2,
+      "Count": -1,
+      "Value": 200
+    }, {}, {}, {}, {}],
+    "svals2": [{}, {}, {}, {}, {}],
+    "svals3": [{}, {}, {}, {}, {}],
+    "svals4": [{}, {}, {}, {}, {}],
+    "svals5": [{}, {}, {}, {}, {}]
+  }]
+}, {
   "id": 600101,
   "card": "3",
   "name": "燕返し",

@@ -22855,11 +22855,23 @@
     "isDispValue": true
   }]
 }, {
+  "funcId": 5042,
+  "funcType": "gainNpFromTargets",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "NP吸収"
+}, {
   "funcId": 5043,
   "funcType": "gainNpFromTargets",
   "funcTargetType": "self",
   "funcTargetTeam": "player",
   "funcPopupText": "NP吸収"
+}, {
+  "funcId": 5044,
+  "funcType": "absorbNpturn",
+  "funcTargetType": "self",
+  "funcTargetTeam": "enemy",
+  "funcPopupText": "チャージ吸収"
 }, {
   "funcId": 5045,
   "funcType": "absorbNpturn",
@@ -28457,6 +28469,34 @@
     }],
     "ckOpIndv": [{
       "id": 2000
+    }],
+    "maxRate": 10000
+  }]
+}, {
+  "funcId": 6434,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "funcPopupText": "威力アップ・対巨人",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_302.png",
+  "buffs": [{
+    "id": 3281,
+    "name": "威力アップ〔巨人〕",
+    "detail": "〔巨人〕特性に与えるダメージをアップ",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_302.png",
+    "type": "upDamage",
+    "vals": [{
+      "id": 3004
+    }, {
+      "id": 3006
+    }, {
+      "id": 3028
+    }],
+    "tvals": [{
+      "id": 2666
+    }],
+    "ckOpIndv": [{
+      "id": 2666
     }],
     "maxRate": 10000
   }]
@@ -68628,6 +68668,147 @@
     "maxRate": 10000
   }]
 }, {
+  "funcId": 23662,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_520.png",
+  "buffs": [{
+    "id": 6146,
+    "name": "",
+    "detail": "",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_520.png",
+    "type": "addIndividuality",
+    "vals": [{
+      "id": 10060
+    }]
+  }]
+}, {
+  "funcId": 23663,
+  "funcType": "subState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "traitVals": [{
+    "id": 10060
+  }]
+}, {
+  "funcId": 23664,
+  "funcType": "setNp",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "NP減少"
+}, {
+  "funcId": 23665,
+  "funcType": "setNpturn",
+  "funcTargetType": "self",
+  "funcTargetTeam": "enemy",
+  "funcPopupText": "チャージ減少"
+}, {
+  "funcId": 23666,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "暗黒詐称",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_462.png",
+  "buffs": [{
+    "id": 6147,
+    "name": "暗黒詐称",
+    "detail": "NPが0%の時に宝具を使用可能にする",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_462.png",
+    "type": "bufftype252",
+    "buffGroup": 2300,
+    "vals": [{
+      "id": 3004
+    }, {
+      "id": 10061
+    }]
+  }]
+}, {
+  "funcId": 23667,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "enemy",
+  "funcPopupText": "暗黒詐称",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_462.png",
+  "buffs": [{
+    "id": 6148,
+    "name": "暗黒詐称",
+    "detail": "チャージが0の時に宝具を使用可能にする",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_462.png",
+    "type": "bufftype252",
+    "buffGroup": 2301,
+    "vals": [{
+      "id": 3004
+    }, {
+      "id": 10061
+    }]
+  }]
+}, {
+  "funcId": 23668,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "buffs": [{
+    "id": 6149,
+    "name": "",
+    "detail": "",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_343.png",
+    "type": "enemyTurnEndFunction",
+    "buffGroup": 2400,
+    "script": {
+      "checkIndvType": 2,
+      "INDIVIDUALITIE": {
+        "id": 10061,
+        "negative": true
+      }
+    },
+    "originalScript": {
+      "checkIndvType": 2,
+      "INDIVIDUALITIE": -10061
+    }
+  }]
+}, {
+  "funcId": 23669,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "functvals": [{
+    "id": 5000,
+    "negative": true
+  }],
+  "buffs": [{
+    "id": 4286,
+    "name": "",
+    "detail": "",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_520.png",
+    "type": "addIndividuality"
+  }]
+}, {
+  "funcId": 23670,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "funcPopupText": "宝具タイプチェンジ",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_361.png",
+  "buffs": [{
+    "id": 6150,
+    "name": "宝具タイプチェンジ",
+    "detail": "宝具のタイプをチェンジする",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_361.png",
+    "type": "tdTypeChange",
+    "script": {
+      "INDIVIDUALITIE": {
+        "id": 506200
+      }
+    },
+    "originalScript": {
+      "INDIVIDUALITIE": 506200
+    },
+    "vals": [{
+      "id": 3004
+    }]
+  }]
+}, {
   "funcId": 23672,
   "funcType": "addStateShort",
   "funcTargetType": "self",
@@ -68933,6 +69114,185 @@
       "id": 3031
     }],
     "maxRate": 5000
+  }]
+}, {
+  "funcId": 23727,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "通常攻撃時追加効果",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_333.png",
+  "buffs": [{
+    "id": 6161,
+    "name": "通常攻撃時追加効果",
+    "detail": "通常攻撃時にNPが100%未満の時、自身のNPを10%消費する【デメリット】＆NPを10%消費できた時、自身の宝具威力をアップ",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_333.png",
+    "type": "commandattackAfterFunction",
+    "vals": [{
+      "id": 3004
+    }],
+    "tvals": [{
+      "id": 5000
+    }]
+  }]
+}, {
+  "funcId": 23728,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "enemy",
+  "funcPopupText": "通常攻撃時追加効果",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_333.png",
+  "buffs": [{
+    "id": 6162,
+    "name": "通常攻撃時追加効果",
+    "detail": "通常攻撃時にチャージが最大ではない時、自身のチャージを1消費する【デメリット】＆チャージを1消費できた時、自身の宝具威力をアップ",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_333.png",
+    "type": "commandattackAfterFunction",
+    "vals": [{
+      "id": 3004
+    }],
+    "tvals": [{
+      "id": 5000
+    }]
+  }]
+}, {
+  "funcId": 23729,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "毎ターン発動",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_343.png",
+  "buffs": [{
+    "id": 6163,
+    "name": "毎ターン発動",
+    "detail": "ターン終了時にNPが100%未満の時、自身のNPを10%消費する【デメリット】＆NPを10%消費できた時、自身の宝具威力をアップ",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_343.png",
+    "type": "selfturnendFunction",
+    "vals": [{
+      "id": 3004
+    }]
+  }]
+}, {
+  "funcId": 23730,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "enemy",
+  "funcPopupText": "毎ターン発動",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_343.png",
+  "buffs": [{
+    "id": 6164,
+    "name": "毎ターン発動",
+    "detail": "ターン終了時にチャージが最大ではない時、自身のチャージを1消費する【デメリット】＆チャージを1消費できた時、自身の宝具威力をアップ",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_343.png",
+    "type": "selfturnendFunction",
+    "vals": [{
+      "id": 3004
+    }]
+  }]
+}, {
+  "funcId": 23731,
+  "funcType": "lossNp",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player"
+}, {
+  "funcId": 23732,
+  "funcType": "addState",
+  "funcTargetType": "ptOne",
+  "funcTargetTeam": "playerAndEnemy",
+  "funcPopupText": "遅延発動",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_331.png",
+  "buffs": [{
+    "id": 6165,
+    "name": "遅延発動",
+    "detail": "敵ターン終了時、自身のHPを回復する",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_331.png",
+    "type": "delayFunction",
+    "vals": [{
+      "id": 3004
+    }]
+  }]
+}, {
+  "funcId": 23733,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "functvals": [{
+    "id": 10061
+  }],
+  "buffs": [{
+    "id": 4286,
+    "name": "",
+    "detail": "",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_520.png",
+    "type": "addIndividuality"
+  }]
+}, {
+  "funcId": 23734,
+  "funcType": "addState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "NP獲得無効",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_509.png",
+  "buffs": [{
+    "id": 6166,
+    "name": "NP獲得無効",
+    "detail": "NPを獲得できなくなる<強化扱い・宝具使用で解除>",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_509.png",
+    "type": "limitMaxNp",
+    "vals": [{
+      "id": 3004
+    }, {
+      "id": 10067
+    }]
+  }]
+}, {
+  "funcId": 23735,
+  "funcType": "subState",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "traitVals": [{
+    "id": 10067
+  }]
+}, {
+  "funcId": 23736,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "buffs": [{
+    "id": 6167,
+    "name": "",
+    "detail": "",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_333.png",
+    "type": "commandattackBeforeFunction",
+    "vals": [{
+      "id": 3004
+    }],
+    "tvals": [{
+      "id": 5000
+    }]
+  }]
+}, {
+  "funcId": 23737,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "buffs": [{
+    "id": 6168,
+    "name": "",
+    "detail": "",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_333.png",
+    "type": "attackBeforeFunctionMainOnly",
+    "vals": [{
+      "id": 3004
+    }],
+    "tvals": [{
+      "id": 5000
+    }, {
+      "id": 4007
+    }],
+    "ckSelfIndv": [{
+      "id": 4007
+    }]
   }]
 }, {
   "funcId": 30003,
@@ -77248,6 +77608,76 @@
       "id": 4002
     }],
     "maxRate": 50000
+  }]
+}, {
+  "funcId": 30440,
+  "funcType": "gainNp",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "NP増加",
+  "functvals": [{
+    "id": 10068,
+    "negative": true
+  }]
+}, {
+  "funcId": 30441,
+  "funcType": "gainNp",
+  "funcTargetType": "self",
+  "funcTargetTeam": "player",
+  "funcPopupText": "NP増加",
+  "functvals": [{
+    "id": 10068,
+    "negative": true
+  }]
+}, {
+  "funcId": 30442,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "funcPopupText": "宝具威力アップ",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_310.png",
+  "functvals": [{
+    "id": 10068
+  }],
+  "buffs": [{
+    "id": 30268,
+    "name": "宝具威力アップ",
+    "detail": "宝具で与えるダメージをアップ<スキル〔穴の空いた宇宙 EX〕の効果によりスコア効果のバトル開始時NP獲得効果が変化したもの>",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_310.png",
+    "type": "upNpdamage",
+    "vals": [{
+      "id": 3004
+    }, {
+      "id": 3006
+    }, {
+      "id": 3030
+    }],
+    "maxRate": 5000
+  }]
+}, {
+  "funcId": 30443,
+  "funcType": "addStateShort",
+  "funcTargetType": "self",
+  "funcTargetTeam": "playerAndEnemy",
+  "funcPopupText": "宝具威力アップ",
+  "funcPopupIcon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_310.png",
+  "functvals": [{
+    "id": 10068
+  }],
+  "buffs": [{
+    "id": 30268,
+    "name": "宝具威力アップ",
+    "detail": "宝具で与えるダメージをアップ<スキル〔穴の空いた宇宙 EX〕の効果によりスコア効果のバトル開始時NP獲得効果が変化したもの>",
+    "icon": "https://static.atlasacademy.io/JP/BuffIcons/bufficon_310.png",
+    "type": "upNpdamage",
+    "vals": [{
+      "id": 3004
+    }, {
+      "id": 3006
+    }, {
+      "id": 3030
+    }],
+    "maxRate": 5000
   }]
 }, {
   "funcId": 94100501,

@@ -99803,6 +99803,90 @@
     []
   ],
   "age": "-",
+  "name": "元旦閑話",
+  "longName": "元旦閑話",
+  "flags": ["closeAfterClear", "mainScenario", "dispFirstQuest", "changeDispClosedMessage"],
+  "banner": "https://static.atlasacademy.io/JP/Banner/questboard_cap_closed_504.png",
+  "priority": 10105,
+  "bgm": {
+    "id": 0
+  },
+  "script": "https://static.atlasacademy.io/JP/Script/Common/NONE.txt",
+  "startType": "quest",
+  "targetId": 5000300,
+  "lastQuestId": 5000300,
+  "releaseConditions": [{
+    "condType": "commonRelease",
+    "condId": 10171002,
+    "warDisplayType": "close",
+    "closedDialogMessage": "『元旦閑話』は\n1月15日 12:59 まで開催します。\n\n開始するには、\n『アフタータイムのはじまり』\nをクリアしている必要があります。"
+  }],
+  "warAdds": [{
+    "warId": 503,
+    "type": "materialParentWar",
+    "priority": 1,
+    "overwriteId": 0,
+    "condType": "questClear",
+    "targetId": 5000300,
+    "startedAt": 1798729200,
+    "endedAt": 1893423600
+  }, {
+    "warId": 503,
+    "type": "warForceHide",
+    "priority": 1,
+    "overwriteId": 0,
+    "condType": "questClear",
+    "targetId": 5000300,
+    "startedAt": 1798729200,
+    "endedAt": 1893423600
+  }],
+  "maps": [{
+    "id": 503,
+    "mapImage": "https://static.atlasacademy.io/JP/Terminal/MapImgs/img_questmap_000503/img_questmap_000503.png",
+    "bgm": {
+      "id": 0
+    }
+  }],
+  "spots": [{
+    "id": 50300,
+    "mapId": 503,
+    "name": "",
+    "quests": [{
+      "id": 5000300,
+      "name": "元旦閑話",
+      "type": "main",
+      "flags": ["noBattle"],
+      "consume": 0,
+      "afterClear": "close",
+      "recommendLv": "1",
+      "spotId": 50300,
+      "warId": 503,
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 5000000
+      }],
+      "phases": [1],
+      "phasesNoBattle": [1],
+      "phaseScripts": [{
+        "phase": 1,
+        "scripts": [{
+          "scriptId": "0500030010",
+          "script": "https://static.atlasacademy.io/JP/Script/05/0500030010.txt"
+        }]
+      }],
+      "priority": 5000300,
+      "noticeAt": 1798729200,
+      "openedAt": 1798729200,
+      "closedAt": 1799985599
+    }]
+  }]
+}, {
+  "id": 504,
+  "coordinates": [
+    [],
+    []
+  ],
+  "age": "-",
   "name": "-",
   "longName": "-",
   "flags": ["mainScenario", "noticeBoard", "changeDispClosedMessage"],
@@ -99814,7 +99898,7 @@
   },
   "script": "https://static.atlasacademy.io/JP/Script/Common/NONE.txt",
   "warAdds": [{
-    "warId": 503,
+    "warId": 504,
     "type": "warForceDisp",
     "priority": 1,
     "overwriteId": 0,
@@ -143947,6 +144031,14 @@
   }, {
     "warId": 9999,
     "type": "banner",
+    "priority": 80630,
+    "overwriteId": 80630,
+    "overwriteBanner": "https://static.atlasacademy.io/JP/Banner/chaldea_category_80630.png",
+    "startedAt": 1798729200,
+    "endedAt": 1799985599
+  }, {
+    "warId": 9999,
+    "type": "banner",
     "priority": 99999,
     "overwriteId": 80536,
     "overwriteBanner": "https://static.atlasacademy.io/JP/Banner/chaldea_category_80536.png",
@@ -171389,6 +171481,38 @@
       "noticeAt": 1794052800,
       "openedAt": 1794052800,
       "closedAt": 1794139199
+    }, {
+      "id": 94167301,
+      "name": "蒼崎橙子体験クエスト",
+      "type": "event",
+      "consume": 5,
+      "afterClear": "close",
+      "recommendLv": "15",
+      "spotId": 999999,
+      "warId": 9999,
+      "gifts": [{
+        "id": 15000,
+        "objectId": 4001,
+        "num": 1
+      }],
+      "groups": [{
+        "type": "eventQuest",
+        "groupId": 80658
+      }],
+      "releaseConditions": [{
+        "type": "questClear",
+        "targetId": 1000011,
+        "closedMessage": "特異点Fクリアで開放"
+      }, {
+        "type": "date",
+        "targetId": 0
+      }],
+      "phases": [1],
+      "phasesWithEnemies": [1],
+      "priority": 94167301,
+      "noticeAt": 1798729200,
+      "openedAt": 1798729200,
+      "closedAt": 1799985599
     }]
   }]
 }, {
